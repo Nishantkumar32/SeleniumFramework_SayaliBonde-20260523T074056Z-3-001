@@ -1,0 +1,5 @@
+(13:52:03) ******** Test Started : loginTest **********
+(13:52:05) Enter Username as Admin
+(13:52:07) Enter Password
+(13:52:07) Click on Login button
+(13:52:23) ******** Test Finished ********

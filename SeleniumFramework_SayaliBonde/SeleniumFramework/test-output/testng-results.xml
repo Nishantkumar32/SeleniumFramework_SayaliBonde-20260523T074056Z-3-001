@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2021-07-21T13:50:54 IST" name="Default suite" finished-at="2021-07-21T13:52:23 IST" duration-ms="89187">
+    <groups>
+    </groups>
+    <test started-at="2021-07-21T13:50:54 IST" name="Default test" finished-at="2021-07-21T13:52:23 IST" duration-ms="89187">
+      <class name="synechron.OrangeApp.OrangeAppWorkflow">
+        <test-method is-config="true" signature="createBrowser()[pri:0, instance:synechron.OrangeApp.OrangeAppWorkflow@3349e9bb]" started-at="2021-07-21T13:50:54 IST" name="createBrowser" finished-at="2021-07-21T13:51:49 IST" duration-ms="54768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createBrowser -->
+        <test-method is-config="true" signature="checkwebdriver()[pri:0, instance:synechron.OrangeApp.OrangeAppWorkflow@3349e9bb]" started-at="2021-07-21T13:52:02 IST" name="checkwebdriver" finished-at="2021-07-21T13:52:02 IST" duration-ms="257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkwebdriver -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:synechron.OrangeApp.OrangeAppWorkflow@3349e9bb]" started-at="2021-07-21T13:52:02 IST" name="setUp" finished-at="2021-07-21T13:52:03 IST" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest(java.util.LinkedHashMap)[pri:0, instance:synechron.OrangeApp.OrangeAppWorkflow@3349e9bb]" started-at="2021-07-21T13:52:03 IST" name="loginTest" data-provider="Inputdata" finished-at="2021-07-21T13:52:23 IST" duration-ms="20351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Test=1, Username=Admin}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+      </class> <!-- synechron.OrangeApp.OrangeAppWorkflow -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
